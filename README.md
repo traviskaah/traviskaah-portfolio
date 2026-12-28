@@ -31,7 +31,6 @@ Now I focus on building in public, graphic design, motion graphics, and small we
 - X: [@traviskaah](https://x.com/traviskaah)
 - Telegram: [t.me/traviskaah](https://t.me/traviskaah)
 - GitHub: [github.com/traviskaah](https://github.com/traviskaah)
-- Behance: [behance.net/Candraseptaandika](https://www.behance.net/Candraseptaandika)
 - Email: [hello.traviskaah@gmail.com](mailto:hello.traviskaah@gmail.com)
 
 ## Tech
