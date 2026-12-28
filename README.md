@@ -4,7 +4,6 @@ Curious about AI, building as I learn.
 
 Personal portfolio and project index, live at [traviskaah.devs.dev](https://traviskaah.devs.dev/).
 
-![traviskaah portfolio preview](https://traviskaah.devs.dev/og.png)
 
 ## About
 
