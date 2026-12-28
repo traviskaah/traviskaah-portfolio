@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>traviskaah</title>
+<meta name="description" content="Curious about AI, building as I learn. Small web tools with AI agents.">
+<meta name="theme-color" content="#0A0A0B">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="canonical" href="https://traviskaah.devs.dev/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="traviskaah">
+<meta property="og:description" content="Curious about AI, building as I learn. Small web tools with AI agents.">
+<meta property="og:url" content="https://traviskaah.devs.dev/">
+<meta property="og:image" content="https://traviskaah.devs.dev/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="traviskaah">
+<meta name="twitter:description" content="Curious about AI, building as I learn. Small web tools with AI agents.">
+<meta name="twitter:image" content="https://traviskaah.devs.dev/og.png">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0A0A0B;--ink:#F2F2F3;--muted:#8A8D95;--bio:#A1A4AC;--faint:#63666E;--label:#6E717A;--line:#1E1F22;--hover:#121316}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font-family:Switzer,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:1px solid var(--ink);outline-offset:2px;border-radius:2px}
+main{max-width:640px;margin:0 auto;padding:72px 24px 64px}
+.identity{display:flex;align-items:center;gap:14px}
+.avatar{width:40px;height:40px;border-radius:50%;object-fit:cover;border:1px solid #26272B;flex:none;background:#111}
+h1{font-size:17px;font-weight:500;letter-spacing:-.01em;line-height:1.25;white-space:nowrap}
+.subtitle{font-size:13px;color:var(--muted);line-height:1.45;margin-top:2px}
+.bio{margin-top:28px;max-width:52ch;font-size:15px;line-height:1.6;color:var(--bio)}
+.bio p+p{margin-top:14px}
+section{margin-top:56px}
+.label{font-size:12px;font-weight:500;color:var(--label);letter-spacing:.02em;margin-bottom:18px}
+.featured{display:block;border-radius:10px}
+.featured img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;transition:border-color 150ms ease}
+.featured:hover img{border-color:#303238}
+.featured-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-top:16px}
+.featured-title{font-size:15px;font-weight:500;letter-spacing:-.01em}
+.featured-url{font-size:13px;color:var(--muted);white-space:nowrap;transition:color 150ms ease}
+.featured:hover .featured-url{color:var(--ink)}
+.desc{font-size:14px;line-height:1.55;color:var(--muted);margin-top:4px}
+.projects{border-top:1px solid var(--line)}
+.project{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 10px;margin:0 -10px;border-bottom:1px solid var(--line);transition:background 150ms ease}
+.project:hover{background:var(--hover)}
+.project-title{font-size:15px;font-weight:500;letter-spacing:-.01em}
+.arrow{color:var(--faint);font-size:14px;flex:none;transition:color 150ms ease,transform 150ms ease}
+.project:hover .arrow{color:var(--ink);transform:translate(2px,-2px)}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+footer nav{display:flex;gap:8px;flex-wrap:wrap;align-items:baseline}
+footer a{transition:color 150ms ease}
+footer a:hover{color:var(--ink)}
+.dot{color:var(--faint)}
+.copy{color:var(--faint)}
+@media(max-width:560px){main{padding:40px 24px 48px}section{margin-top:48px}.featured-head{align-items:flex-start}.project{padding:17px 8px;margin:0 -8px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="identity">
+      <img class="avatar" src="/avatar.png" alt="traviskaah avatar" width="40" height="40">
+      <div>
+        <h1>traviskaah</h1>
+        <p class="subtitle">Curious about AI, building as I learn</p>
+      </div>
+    </div>
+    <div class="bio">
+      <p>Halo! I'm traviskaah from Jakarta, Indonesia.</p>
+      <p>I graduated from a vocational high school majoring in Visual Communication Design (DKV). I have worked as a freelance graphic designer, printing designer, and Discord community moderator.</p>
+      <p>Now I focus on building in public, graphic design, motion graphics, and small web tools with AI agents. I share what I build on the internet.</p>
+    </div>
+  </header>
+
+  <section aria-labelledby="featured">
+    <h2 class="label" id="featured">Featured</h2>
+    <a class="featured" href="https://sandboxrace.devs.dev" target="_blank" rel="noopener noreferrer">
+      <img src="/sandbox-race.jpg" alt="Sandbox Race live telemetry preview" width="1600" height="643">
+      <span class="featured-head">
+        <span class="featured-title">Sandbox Race</span>
+        <span class="featured-url">sandboxrace.devs.dev ↗</span>
+      </span>
+      <span class="desc" style="display:block">Race 17 live cloud sandboxes head-to-head through one ComputeSDK router.</span>
+    </a>
+  </section>
+
+  <section aria-labelledby="projects">
+    <h2 class="label" id="projects">Projects</h2>
+    <div class="projects">
+      <a class="project" href="https://reporadar-dot.pages.dev/?v=2" target="_blank" rel="noopener noreferrer"><span><span class="project-title">RepoRadar</span><span class="desc" style="display:block">500+ AI repos, sorted by category.</span></span><span class="arrow" aria-hidden="true">↗</span></a>
+      <a class="project" href="https://roast-cards.pages.dev/" target="_blank" rel="noopener noreferrer"><span><span class="project-title">Roast Cards</span><span class="desc" style="display:block">Put your X account on the grill and flip your roast card.</span></span><span class="arrow" aria-hidden="true">↗</span></a>
+      <a class="project" href="https://git-wrapped.pages.dev/" target="_blank" rel="noopener noreferrer"><span><span class="project-title">GitHub Wrapped</span><span class="desc" style="display:block">Your GitHub, wrapped. No login, six slides.</span></span><span class="arrow" aria-hidden="true">↗</span></a>
+      <a class="project" href="https://puffly-fun.pages.dev/" target="_blank" rel="noopener noreferrer"><span><span class="project-title">Puffly</span><span class="desc" style="display:block">A little interactive 3D place with a floating ghost.</span></span><span class="arrow" aria-hidden="true">↗</span></a>
+      <a class="project" href="https://mimo-fun.pages.dev/" target="_blank" rel="noopener noreferrer"><span><span class="project-title">MIMO</span><span class="desc" style="display:block">A tiny frosted-glass companion for your cursor.</span></span><span class="arrow" aria-hidden="true">↗</span></a>
+      <a class="project" href="https://smolpost.pages.dev/" target="_blank" rel="noopener noreferrer"><span><span class="project-title">smolpost</span><span class="desc" style="display:block">Tiny tools for creators, in a little desktop. No sign-up.</span></span><span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+
+  <footer>
+    <nav aria-label="Contact">
+      <a href="https://x.com/traviskaah" target="_blank" rel="noopener noreferrer">X</a><span class="dot">·</span>
+      <a href="https://t.me/traviskaah" target="_blank" rel="noopener noreferrer">Telegram</a><span class="dot">·</span>
+      <a href="https://github.com/traviskaah" target="_blank" rel="noopener noreferrer">GitHub</a><span class="dot">·</span>
+      <a href="https://www.behance.net/Candraseptaandika" target="_blank" rel="noopener noreferrer">Behance</a><span class="dot">·</span>
+      <a href="mailto:hello.traviskaah@gmail.com">hello.traviskaah@gmail.com</a>
+    </nav>
+    <span class="copy">© 2026</span>
+  </footer>
+</main>
+</body>
+</html>
